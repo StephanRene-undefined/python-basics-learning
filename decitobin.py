@@ -1,0 +1,6 @@
+num=int(input('enter the number:'))
+binary=bin(num)
+print(binary)
+num1=input('enter the number:')
+octal=oct(int(num1))
+print(octal)
