@@ -21,3 +21,16 @@ elif marks >=50:
     print("E")
 else:
     print("F")
+
+    #nested if
+
+username=input("enter username:")
+password=input("enter password:")
+
+if username =="admin":
+    if password =="1234":
+        print("login successful")
+    else:
+        print("incorrect password")
+else:
+    print("incorrect username")
